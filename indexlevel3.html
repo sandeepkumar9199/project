@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu bar</title>
+</head>
+<body>
+    <table border="black">
+        <caption>Food Menu</caption>
+        <!-- Table header -->
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Price</th>
+          </tr>
+      </thead>
+    <!-- Table body -->
+    <tbody>
+        <tr>
+            <td>Frooti</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>samosa</td>
+            <td>12</td>
+        </tr>
+        <tr>
+            <td>chips</td>
+            <td>20</td>
+        </tr>
+    </tbody>
+    <footer>
+    <tr>
+        <td>sum</td>
+        <td>32</td>
+    </tr>
+</footer>
+    </table>
+    <hr>
+
+    <!-- Colspan & Rowspan Attributes -->
+     <table border="black">
+        <caption>Food Menu</caption>
+        <tr>
+            <th rowspan="2">Item</th>
+            <th colspan="2">Price</th>
+        </tr>
+        <tr>
+            <th>INR</th>
+            <th>USD</th>
+        </tr>
+        <tr>
+            <td>Frooti</td>
+            <td>10</td>
+            <td>0.14</td>
+        </tr>
+       <tr>
+        <td>Samosa</td>
+        <td>20</td>
+        <td>0.30</td>
+       </tr>
+       <tr>
+        <td>chips</td>
+        <td>26</td>
+        <td>30.9</td>
+       </tr>
+     </table>
+     <hr>
+     <!-- practics qs -->
+
+     <table border="black">
+        <caption>A test table with merged cells</caption>
+        <header>
+            <tr>
+                <th rowspan="2"></th>
+                <th colspan="2">Average</th>
+            </tr>
+            <tr>
+                <th>Height</th>
+                <th>Weight</th>
+                <th>Red Eyes</th>
+            </tr>
+        </header>
+        <tr>
+            <td>Males</td>
+            <td>1.9</td>
+            <td>0.003</td>
+            <td>40%</td>
+        </tr>
+        <tr>
+            <td>Females</td>
+            <td>1.7</td>
+            <td>0.002</td>
+            <td>43%</td>
+        </tr>
+     </table>
+     <hr>
+     <br>
+     <table border="black">
+        <caption>A test table with merged cells</caption>
+        <tr>
+            <td rowspan="2"></td>
+            <td colspan="2">Average</td>
+            <td rowspan="2">Red Eyes</td>
+        </tr>
+        <tr>
+            <td>Height</td>
+            <td>weight</td>
+        </tr>
+     <tr>
+        <td>Males</td>
+        <td>1.9</td>
+        <td>0.003</td>
+        <td>40%</td>
+    </tr>
+    <tr>
+        <td>Females</td>
+        <td>1.7</td>
+        <td>0.002</td>
+        <td>43%</td>
+    </tr>
+ </table>
+ <hr>
+ <!-- From in html -->
+  
+  <from action="/action">
+    <div>
+    <label>
+    Username
+   <input type="text" placeholder="user"> 
+</label>
+</div>
+   <br>
+   <div>
+   <label>
+   Password
+   <input type="password" placeholder="Password">
+</label>
+</div>
+   <br> 
+   <button>Submit</button>
+   <button type="hello">submit</button>
+   <button type="reset">reset</button>
+   <br>
+   <input type="time" placeholder="user"> 
+   <br>
+   Color
+   <input type="color" placeholder="user"> 
+   <br>
+   checkbox
+   <input type="checkbox" placeholder="user">
+   <br>
+   <input type="button" value="click me!">
+  </from> -->
+  
+    
+  <!-- from element -->
+
+  <!-- Button tag -->
+   <br> 
+   <!-- name tag -->
+     <hr>
+    
+      <form action="/server?">
+        <div>
+            <label for="username">usernaem: </label>
+            <input typy="username" placeholder="enter user" id="username" name="username">
+        </div>
+        <div>
+            <label for="password">password: </label>
+            <input type="password" placeholder="password" id="password">
+        </div>
+        <button>submit</button>
+      </form>
+   
+     <from action="https://in.search.yahoo.com/search">
+        <input type="text" name="q" placeholder="search in google">
+        <button>search</button>
+     </from>
+     <br>
+      <form action="/server">
+        <input type="checkbox" name="age" id="age">
+     <label for="age">I am 18+</label>
+     </form>
+     <div>
+        <input type="radio" name="fruits" id="apple">
+        <label for="Apple">Apple</label>
+        <input type="radio" name="fruits" id="mango">
+        <label for="mango">mango</label>
+        <input type="radio" name="fruits" id="orange">
+        <label for="orange">orange</label>
+     </div>
+     <button>submit</button> 
+
+     <!-- select tag -->
+
+      <div>
+        choose your profession
+        <select name="profession" id="profession">
+           <option value="stu">student</option>
+           <option value="dev">developer</option>
+           <option value="emp">employee</option>
+           <option value="eng" selected>engineer</option>
+
+        </select>
+     </div>
+     <button>submit</button> 
+<br>
+     <!-- volume  -->
+      <label for="vol">select your volume level:</label>
+     <input type="range" id="vol" min="0" max="100" name="volume" step="10" volume="50"> 
+
+     <br>
+     <label for="feedback">please give your variable feedback: </label>
+   <textarea name="text" rows="5" cols="100" id="feedback" placeholder="enter your feedback"></textarea>
+   <button>submit</button>
+    
+   <h1>Register form</h1>
+   <div> 
+    <input type="text" placeholder="first name">
+    <input type="text" placeholder="last name">
+   </div>
+   <div>
+    please select gender 
+   <select>
+    <option value="male">male</option>
+    <option value="female">female</option>
+   </select>
+   </div>
+   <div>
+    Do you agrees to all terms of service?
+    <input type="checkbox">
+    <label for="checkbox">Yes, I agree</label>
+   </div>
+   <button>Register</button>
+     
+</body>
+</html>
